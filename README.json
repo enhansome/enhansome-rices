@@ -14,7 +14,7 @@
             "id": 1370049625,
             "language": "Swift",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-24T16:26:11Z",
+            "last_commit": "2026-11-29T01:57:30Z",
             "open_issues": 0,
             "owner": "Silvertree2010",
             "repo": "ApolloShell",
@@ -58,7 +58,7 @@
             "open_issues": 0,
             "owner": "tuxdotrs",
             "repo": "nix-config",
-            "stars": 103,
+            "stars": 104,
             "topics": [
               "dotfiles",
               "flake",
@@ -182,7 +182,7 @@
             "open_issues": 6,
             "owner": "namishh",
             "repo": "crystal",
-            "stars": 889,
+            "stars": 890,
             "topics": [
               "awesome",
               "awesomewm",
@@ -436,7 +436,7 @@
             "id": 498829633,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-25T02:28:07Z",
+            "last_commit": "2026-11-28T19:30:59Z",
             "open_issues": 0,
             "owner": "PassiveLemon",
             "repo": "lemonix",
@@ -652,7 +652,7 @@
             "open_issues": 4,
             "owner": "Stardust-kyun",
             "repo": "calla",
-            "stars": 751,
+            "stars": 750,
             "topics": [
               "awesomewm",
               "calla",
@@ -809,7 +809,7 @@
             "open_issues": 7,
             "owner": "gh0stzk",
             "repo": "dotfiles",
-            "stars": 4793,
+            "stars": 4796,
             "topics": [
               "alacritty",
               "archlinux",
@@ -874,7 +874,7 @@
             "open_issues": 0,
             "owner": "hlissner",
             "repo": "dotfiles",
-            "stars": 1955,
+            "stars": 1956,
             "topics": [
               "dotfiles",
               "nix-flake",
@@ -1443,7 +1443,7 @@
             "open_issues": 5,
             "owner": "1amSimp1e",
             "repo": "dots",
-            "stars": 1748,
+            "stars": 1749,
             "topics": [
               "arch",
               "customization",
@@ -1697,7 +1697,7 @@
             "open_issues": 5,
             "owner": "1amSimp1e",
             "repo": "dots",
-            "stars": 1748,
+            "stars": 1749,
             "topics": [
               "arch",
               "customization",
@@ -1769,7 +1769,7 @@
             "open_issues": 1,
             "owner": "AymanLyesri",
             "repo": "ArchEclipse",
-            "stars": 713,
+            "stars": 714,
             "topics": [
               "archlinux",
               "dotfiles",
@@ -1947,10 +1947,10 @@
             "language": "QML",
             "license": "GPL-3.0",
             "last_commit": "2026-11-15T03:44:29Z",
-            "open_issues": 745,
+            "open_issues": 746,
             "owner": "end-4",
             "repo": "dots-hyprland",
-            "stars": 16752,
+            "stars": 16768,
             "topics": [
               "dotfiles",
               "hyprland",
@@ -1981,7 +1981,7 @@
             "open_issues": 2,
             "owner": "HeinzDev",
             "repo": "Hyprland-dotfiles",
-            "stars": 353,
+            "stars": 352,
             "topics": []
           },
           "title": "HeinzDev",
@@ -2163,7 +2163,7 @@
             "open_issues": 89,
             "owner": "prasanthrangan",
             "repo": "hyprdots",
-            "stars": 8459,
+            "stars": 8458,
             "topics": [
               "arch",
               "archlinux",
@@ -2201,7 +2201,7 @@
             "id": 470315507,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-28T02:24:47Z",
+            "last_commit": "2026-11-28T12:00:28Z",
             "open_issues": 10,
             "owner": "qxb3",
             "repo": "conf",
@@ -2228,7 +2228,7 @@
             "id": 745799966,
             "language": "QML",
             "license": null,
-            "last_commit": "2026-11-27T11:55:18Z",
+            "last_commit": "2026-11-28T13:20:47Z",
             "open_issues": 0,
             "owner": "shub39",
             "repo": "dotfiles",
@@ -2884,7 +2884,7 @@
             "open_issues": 1,
             "owner": "owl4ce",
             "repo": "dotfiles",
-            "stars": 2168,
+            "stars": 2167,
             "topics": [
               "dotfiles",
               "dunst",
@@ -2955,7 +2955,7 @@
             "open_issues": 0,
             "owner": "Darkkal44",
             "repo": "Cozytile",
-            "stars": 966,
+            "stars": 968,
             "topics": [
               "cozy",
               "dotiles",
@@ -3441,7 +3441,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:21:55.763Z",
+    "last_updated": "2026-11-29T02:19:37.788Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome unix user rices!",
@@ -3453,7 +3453,7 @@
       "open_issues": 0,
       "owner": "zemmsoares",
       "repo": "awesome-rices",
-      "stars": 1397,
+      "stars": 1394,
       "topics": [
         "awesome-list",
         "awesomewm",
