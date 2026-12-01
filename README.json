@@ -18,7 +18,7 @@
             "open_issues": 0,
             "owner": "Silvertree2010",
             "repo": "ApolloShell",
-            "stars": 141,
+            "stars": 143,
             "topics": [
               "appkit",
               "caelestia",
@@ -161,7 +161,7 @@
             "open_issues": 2,
             "owner": "Amitabha37377",
             "repo": "Dotfiles",
-            "stars": 551,
+            "stars": 550,
             "topics": []
           },
           "title": "Amitabha37377",
@@ -467,7 +467,7 @@
             "open_issues": 1,
             "owner": "rifsxd",
             "repo": "oh-my-awesomewm-dots",
-            "stars": 18,
+            "stars": 17,
             "topics": []
           },
           "title": "rifsxd",
@@ -513,7 +513,7 @@
             "open_issues": 44,
             "owner": "raexera",
             "repo": "yoru",
-            "stars": 3570,
+            "stars": 3568,
             "topics": [
               "aesthetic",
               "arch-linux",
@@ -652,7 +652,7 @@
             "open_issues": 4,
             "owner": "Stardust-kyun",
             "repo": "calla",
-            "stars": 750,
+            "stars": 749,
             "topics": [
               "awesomewm",
               "calla",
@@ -809,7 +809,7 @@
             "open_issues": 7,
             "owner": "gh0stzk",
             "repo": "dotfiles",
-            "stars": 4799,
+            "stars": 4797,
             "topics": [
               "alacritty",
               "archlinux",
@@ -870,7 +870,7 @@
             "id": 8497338,
             "language": "Janet",
             "license": "MIT",
-            "last_commit": "2026-11-29T07:54:41Z",
+            "last_commit": "2026-11-30T07:23:35Z",
             "open_issues": 0,
             "owner": "hlissner",
             "repo": "dotfiles",
@@ -1443,7 +1443,7 @@
             "open_issues": 5,
             "owner": "1amSimp1e",
             "repo": "dots",
-            "stars": 1749,
+            "stars": 1750,
             "topics": [
               "arch",
               "customization",
@@ -1697,7 +1697,7 @@
             "open_issues": 5,
             "owner": "1amSimp1e",
             "repo": "dots",
-            "stars": 1749,
+            "stars": 1750,
             "topics": [
               "arch",
               "customization",
@@ -1769,7 +1769,7 @@
             "open_issues": 1,
             "owner": "AymanLyesri",
             "repo": "ArchEclipse",
-            "stars": 715,
+            "stars": 713,
             "topics": [
               "archlinux",
               "dotfiles",
@@ -1947,10 +1947,10 @@
             "language": "QML",
             "license": "GPL-3.0",
             "last_commit": "2026-11-15T03:44:29Z",
-            "open_issues": 745,
+            "open_issues": 744,
             "owner": "end-4",
             "repo": "dots-hyprland",
-            "stars": 16785,
+            "stars": 16789,
             "topics": [
               "dotfiles",
               "hyprland",
@@ -2032,7 +2032,7 @@
             "open_issues": 1,
             "owner": "MathisP75",
             "repo": "summer-day-and-night",
-            "stars": 565,
+            "stars": 566,
             "topics": []
           },
           "title": "MathisP75",
@@ -2163,7 +2163,7 @@
             "open_issues": 89,
             "owner": "prasanthrangan",
             "repo": "hyprdots",
-            "stars": 8458,
+            "stars": 8454,
             "topics": [
               "arch",
               "archlinux",
@@ -2228,11 +2228,11 @@
             "id": 745799966,
             "language": "QML",
             "license": null,
-            "last_commit": "2026-11-29T11:41:32Z",
+            "last_commit": "2026-11-30T13:11:35Z",
             "open_issues": 0,
             "owner": "shub39",
             "repo": "dotfiles",
-            "stars": 406,
+            "stars": 405,
             "topics": [
               "dotfiles",
               "niri",
@@ -2784,7 +2784,7 @@
             "open_issues": 2,
             "owner": "TheWisker",
             "repo": "Shikai",
-            "stars": 137,
+            "stars": 136,
             "topics": [
               "archy",
               "greeter-theme",
@@ -3441,7 +3441,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:46:22.541Z",
+    "last_updated": "2026-12-01T09:59:12.524Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome unix user rices!",
@@ -3453,7 +3453,7 @@
       "open_issues": 0,
       "owner": "zemmsoares",
       "repo": "awesome-rices",
-      "stars": 1394,
+      "stars": 1395,
       "topics": [
         "awesome-list",
         "awesomewm",
